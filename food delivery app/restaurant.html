@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Burger House | Foodify</title>
+  <link rel="stylesheet" href="restaurant.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="restaurant-hero">
+  <div class="overlay"></div>
+  <div class="hero-content">
+    <h1>Burger House 🍔</h1>
+    <p>⭐ 4.6 • 25–30 mins • Free Delivery</p>
+  </div>
+</header>
+
+<!-- CATEGORY TABS -->
+<section class="categories">
+  <button class="active" onclick="filterMenu('all')">All</button>
+  <button onclick="filterMenu('burger')">Burgers</button>
+  <button onclick="filterMenu('drink')">Drinks</button>
+  <button onclick="filterMenu('combo')">Combos</button>
+</section>
+
+<!-- MENU -->
+<section class="menu">
+
+  <div class="menu-item burger show">
+    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd">
+    <div>
+      <h3>Cheese Burger</h3>
+      <p>Juicy beef patty with cheese</p>
+      <span>$6.99</span>
+    </div>
+    <div class="actions">
+      <button onclick="changeQty(this, -1)">−</button>
+      <span class="qty">1</span>
+      <button onclick="changeQty(this, 1)">+</button>
+      <button class="add" onclick="addItem(this,'Cheese Burger',6.99)">Add</button>
+    </div>
+  </div>
+
+  <div class="menu-item combo show">
+    <img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+    <div>
+      <h3>Burger Combo</h3>
+      <p>Burger + Fries + Drink</p>
+      <span>$10.99</span>
+    </div>
+    <div class="actions">
+      <button onclick="changeQty(this, -1)">−</button>
+      <span class="qty">1</span>
+      <button onclick="changeQty(this, 1)">+</button>
+      <button class="add" onclick="addItem(this,'Burger Combo',10.99)">Add</button>
+    </div>
+  </div>
+
+  <div class="menu-item drink show">
+    <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e">
+    <div>
+      <h3>Cold Drink</h3>
+      <p>Chilled soft drink</p>
+      <span>$2.49</span>
+    </div>
+    <div class="actions">
+      <button onclick="changeQty(this, -1)">−</button>
+      <span class="qty">1</span>
+      <button onclick="changeQty(this, 1)">+</button>
+      <button class="add" onclick="addItem(this,'Cold Drink',2.49)">Add</button>
+    </div>
+  </div>
+
+</section>
+
+<!-- FLOATING CART -->
+<div class="floating-cart" onclick="window.location.href='cart.html'">
+  🛒 View Cart
+</div>
+
+</body>
+</html>
